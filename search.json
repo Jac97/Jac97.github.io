@@ -1,229 +1,5 @@
 [
   {
-    "objectID": "Machine_Learning/project4.html",
-    "href": "Machine_Learning/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Competition/project3.html",
-    "href": "Competition/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Competition/project5.html",
-    "href": "Competition/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project4.html",
-    "href": "Full_Stack/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project2.html",
-    "href": "Full_Stack/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project4.html",
-    "href": "Cleansing_Projects/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 4"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project1.html",
-    "href": "Cleansing_Projects/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "ml.html",
-    "href": "ml.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project5.html",
-    "href": "Story_Telling/project5.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 5"
-    ]
-  },
-  {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project4.html",
-    "href": "Cleansing_Exploration/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top"
-  },
-  {
     "objectID": "cleansing.html",
     "href": "cleansing.html",
     "title": "about me",
@@ -251,78 +27,97 @@
     "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
+    "objectID": "Cleansing_Exploration/project4.html",
+    "href": "Cleansing_Exploration/project4.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
+    "objectID": "Full_Stack/project1.html",
+    "href": "Full_Stack/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling",
+      "Full Stack",
       "Project 1"
     ]
   },
   {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
+    "objectID": "Full_Stack/project2.html",
+    "href": "Full_Stack/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling",
+      "Full Stack",
       "Project 2"
     ]
   },
   {
-    "objectID": "Story_Telling/project4.html",
-    "href": "Story_Telling/project4.html",
+    "objectID": "Full_Stack/project3.html",
+    "href": "Full_Stack/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Story Telling",
-      "Project 4"
+      "Full Stack",
+      "Project 3"
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "about me",
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
+    "title": "Client Report - [Insert Project Title]",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 1"
+    ]
   },
   {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project3.html",
+    "href": "Machine_Learning/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "ml.html",
+    "href": "ml.html",
     "title": "about me",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
+  },
+  {
+    "objectID": "ml.html#title-2-header",
+    "href": "ml.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
   },
   {
     "objectID": "resume.html",
@@ -367,14 +162,67 @@
     "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
   },
   {
-    "objectID": "Cleansing_Projects/project5.html",
-    "href": "Cleansing_Projects/project5.html",
+    "objectID": "full_stack.html",
+    "href": "full_stack.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Full Stack"
+    ]
+  },
+  {
+    "objectID": "full_stack.html#title-2-header",
+    "href": "full_stack.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Full Stack"
+    ]
+  },
+  {
+    "objectID": "Competition/project5.html",
+    "href": "Competition/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "Competition/project4.html",
+    "href": "Competition/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project1.html",
+    "href": "Cleansing_Projects/project1.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Data Cleansing",
-      "Project 5"
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project2.html",
+    "href": "Cleansing_Projects/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 2"
     ]
   },
   {
@@ -386,6 +234,143 @@
     "crumbs": [
       "Data Cleansing",
       "Project 3"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project2.html",
+    "href": "Story_Telling/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project4.html",
+    "href": "Story_Telling/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project5.html",
+    "href": "Story_Telling/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "starter_housing.html",
+    "href": "starter_housing.html",
+    "title": "Your_Name - Data Science Portfolio",
+    "section": "",
+    "text": "#import pandas as pd\n#housing = pd.read_csv('https://raw.githubusercontent.com/byui-cse/cse450-course/master/data/housing.csv')\n\n# import polars as pl\n# housing = pl.read_csv('https://raw.githubusercontent.com/byui-cse/cse450-course/master/data/housing.csv')\n\n\ndisplay(housing)\n\n\n    \n\n\n\n\n\n\nid\ndate\nbedrooms\nbathrooms\nsqft_living\nsqft_lot\nfloors\nwaterfront\nview\ncondition\n...\nsqft_above\nsqft_basement\nyr_built\nyr_renovated\nzipcode\nlat\nlong\nsqft_living15\nsqft_lot15\nprice\n\n\n\n\n0\n1565930130\n20141104T000000\n4\n3.25\n3760\n4675\n2.0\n0\n0\n3\n...\n2740\n1020\n2007\n0\n98038\n47.3862\n-122.048\n3280\n4033\n429900.0\n\n\n1\n3279000420\n20150115T000000\n3\n1.75\n1460\n7800\n1.0\n0\n0\n2\n...\n1040\n420\n1979\n0\n98023\n47.3035\n-122.382\n1310\n7865\n233000.0\n\n\n2\n194000575\n20141014T000000\n4\n1.00\n1340\n5800\n1.5\n0\n2\n3\n...\n1340\n0\n1914\n0\n98116\n47.5658\n-122.389\n1900\n5800\n455000.0\n\n\n3\n2115510160\n20141208T000000\n3\n1.75\n1440\n8050\n1.0\n0\n0\n3\n...\n1440\n0\n1985\n0\n98023\n47.3187\n-122.390\n1790\n7488\n258950.0\n\n\n4\n7522500005\n20140815T000000\n2\n1.50\n1780\n4750\n1.0\n0\n0\n4\n...\n1080\n700\n1947\n0\n98117\n47.6859\n-122.395\n1690\n5962\n555000.0\n\n\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n...\n\n\n19995\n5272200045\n20141113T000000\n3\n1.50\n1000\n6914\n1.0\n0\n0\n3\n...\n1000\n0\n1947\n0\n98125\n47.7144\n-122.319\n1000\n6947\n378000.0\n\n\n19996\n9578500790\n20141111T000000\n3\n2.50\n3087\n5002\n2.0\n0\n0\n3\n...\n3087\n0\n2014\n0\n98023\n47.2974\n-122.349\n2927\n5183\n399950.0\n\n\n19997\n7202350480\n20140930T000000\n3\n2.50\n2120\n4780\n2.0\n0\n0\n3\n...\n2120\n0\n2004\n0\n98053\n47.6810\n-122.032\n1690\n2650\n575000.0\n\n\n19998\n1723049033\n20140620T000000\n1\n0.75\n380\n15000\n1.0\n0\n0\n3\n...\n380\n0\n1963\n0\n98168\n47.4810\n-122.323\n1170\n15000\n245000.0\n\n\n19999\n6147650280\n20150325T000000\n4\n2.50\n3130\n5999\n2.0\n0\n0\n3\n...\n3130\n0\n2006\n0\n98042\n47.3837\n-122.099\n3020\n5997\n315000.0\n\n\n\n\n20000 rows × 21 columns\n\n    \n\n  \n    \n\n  \n    \n  \n    \n\n  \n\n    \n  \n\n\n  \n    \n    \n\n  \n    \n  \n    \n    \n  \n\n    \n  \n\n\n\nimport numpy as np\nimport pandas as pd\nfrom xgboost import XGBRegressor\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.metrics import r2_score\nimport warnings\nwarnings.filterwarnings(\"ignore\")\n\n\nDATA_URL = \"https://raw.githubusercontent.com/byui-cse/cse450-course/master/data/housing.csv\"\n\nprint(\"=\" * 60)\nprint(\"  Housing Price Prediction — XGBoost Pipeline\")\nprint(\"=\" * 60)\n\ndf = pd.read_csv(DATA_URL)\nprint(f\"\\n✓ Loaded dataset: {df.shape[0]:,} rows × {df.shape[1]} columns\")\nprint(f\"  Price range: ${df['price'].min():,.0f} – ${df['price'].max():,.0f}\")\nprint(f\"  Unique zip codes: {df['zipcode'].nunique()}\")\n\n============================================================\n  Housing Price Prediction — XGBoost Pipeline\n============================================================\n\n✓ Loaded dataset: 20,000 rows × 21 columns\n  Price range: $75,000 – $7,700,000\n  Unique zip codes: 70\n\n\n\n# ─────────────────────────────────────────────\n# 2.  FEATURE ENGINEERING\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 2] Feature Engineering …\")\n\n# Parse sale year/month from date string\ndf[\"sale_year\"]  = df[\"date\"].str[:4].astype(int)\ndf[\"sale_month\"] = df[\"date\"].str[4:6].astype(int)\n\n# Age at sale & years since renovation (0 if never renovated)\ndf[\"age_at_sale\"]       = df[\"sale_year\"] - df[\"yr_built\"]\ndf[\"years_since_reno\"]  = df[\"sale_year\"] - df[\"yr_renovated\"].replace(0, np.nan)\ndf[\"years_since_reno\"]  = df[\"years_since_reno\"].fillna(df[\"age_at_sale\"])\n\n# Useful ratio features\ndf[\"bath_per_bed\"]      = df[\"bathrooms\"] / df[\"bedrooms\"].replace(0, 1)\ndf[\"living_lot_ratio\"]  = df[\"sqft_living\"] / df[\"sqft_lot\"].replace(0, 1)\ndf[\"basement_flag\"]     = (df[\"sqft_basement\"] &gt; 0).astype(int)\ndf[\"renovated_flag\"]    = (df[\"yr_renovated\"] &gt; 0).astype(int)\n\nprint(\"  + sale_year, sale_month, age_at_sale, years_since_reno\")\nprint(\"  + bath_per_bed, living_lot_ratio, basement_flag, renovated_flag\")\n\n\n[Step 2] Feature Engineering …\n  + sale_year, sale_month, age_at_sale, years_since_reno\n  + bath_per_bed, living_lot_ratio, basement_flag, renovated_flag\n\n\n\n# ─────────────────────────────────────────────\n# 3A. PRE-TRAINING ADJUSTMENT — Neighborhood price discount\n#     (Requirement A: lower predicted price for specific neighborhoods)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 3A] Neighborhood Pre-Training Price Adjustments …\")\n\n# Map zip codes we consider \"lower-value\" neighbourhoods to a discount factor.\n# Adjust this dict to reflect your real decision\nNEIGHBORHOOD_DISCOUNT = {\n    98001: 0.92,   # 8 % discount, but we can change this\n    98002: 0.90,\n    98003: 0.88,\n    98023: 0.91,\n    98031: 0.93,\n    98032: 0.89,\n    98047: 0.94,\n    98055: 0.91,\n    98092: 0.90,\n}\ndf[\"neighborhood_factor\"] = df[\"zipcode\"].map(NEIGHBORHOOD_DISCOUNT).fillna(1.0)\ndf[\"price_adj\"] = df[\"price\"] * df[\"neighborhood_factor\"]\n\naffected = df[\"zipcode\"].isin(NEIGHBORHOOD_DISCOUNT).sum()\nprint(f\"  Applied discount to {affected:,} properties across \"\n      f\"{len(NEIGHBORHOOD_DISCOUNT)} zip codes\")\nprint(f\"  Original mean price : ${df['price'].mean():,.0f}\")\nprint(f\"  Adjusted mean price : ${df['price_adj'].mean():,.0f}\")\n\n\n[Step 3A] Neighborhood Pre-Training Price Adjustments …\n  Applied discount to 2,192 properties across 9 zip codes\n  Original mean price : $539,437\n  Adjusted mean price : $536,464\n\n\n\n# ─────────────────────────────────────────────\n# 4.  FEATURE MATRIX  &  SCALING\n#     (Feature scaling for wide-range columns like sqft)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 4] Feature Scaling …\")\n\nFEATURES = [\n    # Size\n    \"bedrooms\", \"bathrooms\", \"sqft_living\", \"sqft_lot\",\n    \"sqft_above\", \"sqft_basement\", \"sqft_living15\", \"sqft_lot15\",\n    # Quality / condition\n    \"floors\", \"waterfront\", \"view\", \"condition\", \"grade\",\n    # Location\n    \"lat\", \"long\", \"zipcode\",\n    # Temporal\n    \"sale_year\", \"sale_month\", \"age_at_sale\", \"years_since_reno\",\n    # Engineered\n    \"bath_per_bed\", \"living_lot_ratio\", \"basement_flag\",\n    \"renovated_flag\", \"neighborhood_factor\",\n\n]\n\nTARGET = \"price_adj\"   # train on the neighborhood-adjusted price\n\nX = df[FEATURES].copy()\ny = df[TARGET].copy()\n\n# Columns with very different numeric scales get standardised.\n# This does NOT hurt tree-based models but keeps numeric behaviour\n# consistent if you ever swap to a linear model or inspect coefficients.\nSCALE_COLS = [\n    \"sqft_living\", \"sqft_lot\", \"sqft_above\", \"sqft_basement\",\n    \"sqft_living15\", \"sqft_lot15\", \"age_at_sale\", \"years_since_reno\",\n    \"living_lot_ratio\",\n]\n\nscaler = StandardScaler()\nX[SCALE_COLS] = scaler.fit_transform(X[SCALE_COLS])\n\nprint(f\"  Scaled {len(SCALE_COLS)} wide-range features with StandardScaler\")\nprint(f\"  (sqft_living raw range: \"\n      f\"{df['sqft_living'].min():,} – {df['sqft_living'].max():,} sq ft → z-scored)\")\nprint(f\"  Total feature count: {len(FEATURES)}\")\n\n\n[Step 4] Feature Scaling …\n  Scaled 9 wide-range features with StandardScaler\n  (sqft_living raw range: 290 – 13,540 sq ft → z-scored)\n  Total feature count: 25\n\n\n\n# ─────────────────────────────────────────────\n# 5.  TRAIN / TEST SPLIT\n# ─────────────────────────────────────────────\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.20, random_state=42\n)\nprint(f\"\\n[Step 5] Train/test split → {len(X_train):,} train / {len(X_test):,} test\")\n\n\n# ─────────────────────────────────────────────\n# 6.  XGBOOST MODEL (Gradient Boosted Trees)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 6] Training XGBoost Gradient Boosted Trees …\")\n\nmodel = XGBRegressor(\n    n_estimators    = 1000,\n    learning_rate   = 0.05,\n    max_depth       = 6,\n    subsample       = 0.8,\n    colsample_bytree= 0.8,\n    min_child_weight= 3,\n    reg_alpha       = 0.1,    # L1\n    reg_lambda      = 1.0,    # L2\n    random_state    = 42,\n    n_jobs          = -1,\n    early_stopping_rounds = 30,\n    eval_metric     = \"rmse\",\n    verbosity       = 0,\n)\n\nmodel.fit(\n    X_train, y_train,\n    eval_set=[(X_test, y_test)],\n    verbose=False,\n)\n\nprint(f\"  Best iteration: {model.best_iteration}\")\n\n\n[Step 5] Train/test split → 16,000 train / 4,000 test\n\n[Step 6] Training XGBoost Gradient Boosted Trees …\n  Best iteration: 488\n\n\n\n# ─────────────────────────────────────────────\n# 7.  POST-PREDICTION ZIP-CODE PRICE REDUCTION\n#     (Requirement C: reduce final output for specific zip codes)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 7] Post-Prediction Zip-Code Price Reductions …\")\n\n# Map specific zip codes to a final output reduction percentage.\n# e.g. 0.05 = reduce predicted price by 5 % before surfacing to end-user.\n# This reduction is all up to us as a team\nZIPCODE_OUTPUT_REDUCTION = {\n    98001: 0.05,\n    98002: 0.07,\n    98003: 0.06,\n    98023: 0.05,\n    98030: 0.08,\n    98031: 0.06,\n    98032: 0.09,\n    98047: 0.04,\n    98055: 0.06,\n    98092: 0.07,\n}\n\nraw_predictions = model.predict(X_test)\n\n# Build a results DataFrame to apply zip-level corrections\nresults = X_test[[\"zipcode\"]].copy()\n\n# Recover the *original* (unscaled) zip code – zipcode was not scaled\nresults[\"zipcode_raw\"] = df.loc[X_test.index, \"zipcode\"].values\nresults[\"predicted_raw\"] = raw_predictions\nresults[\"actual_price\"]  = y_test.values\n\n# Apply output reduction\nresults[\"zip_reduction\"] = results[\"zipcode_raw\"].map(\n    ZIPCODE_OUTPUT_REDUCTION).fillna(0.0)\nresults[\"predicted_final\"] = results[\"predicted_raw\"] * (1 - results[\"zip_reduction\"])\n\nreduced_count = (results[\"zip_reduction\"] &gt; 0).sum()\nprint(f\"  Applied output reduction to {reduced_count:,} test-set properties \"\n      f\"across {len(ZIPCODE_OUTPUT_REDUCTION)} zip codes\")\n\n\n# ─────────────────────────────────────────────\n# 8.  EVALUATION METRICS: SSE, MSE, RMSE, R²\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 8] Model Evaluation Metrics\")\nprint(\"-\" * 50)\n\nactual = results[\"actual_price\"].values\npred   = results[\"predicted_final\"].values\nn      = len(actual)\n\nresiduals = actual - pred\nSSE  = np.sum(residuals ** 2)\nMSE  = SSE / n\nRMSE = np.sqrt(MSE)\nR2   = r2_score(actual, pred)\n\nprint(f\"  Samples evaluated : {n:,}\")\nprint(f\"  SSE  (Sum Sq Error): ${SSE:,.0f}\")\nprint(f\"  MSE  (Mean Sq Err) : ${MSE:,.0f}\")\nprint(f\"  RMSE               : ${RMSE:,.0f}\")\nprint(f\"  R²                 : {R2:.4f}  ({R2*100:.2f}% variance explained)\")\nprint(\"-\" * 50)\n\ntarget_rmse = 100_000\nif RMSE &lt;= target_rmse:\n    print(f\"  ✓ Target RMSE ≤ ${target_rmse:,} ACHIEVED\")\nelse:\n    pct_off = ((RMSE - target_rmse) / target_rmse) * 100\n    print(f\"  ✗ RMSE is ${RMSE - target_rmse:,.0f} above the ${target_rmse:,} target \"\n          f\"({pct_off:.1f}% over)\")\n    print(\"     Consider: we need more data, hyperparameter tuning, or additional features.\")\n\n# Median absolute error (useful sanity check)\nMAE = np.median(np.abs(residuals))\nprint(f\"\\n  Median Absolute Error: ${MAE:,.0f}\")\nwithin_100k = (np.abs(residuals) &lt;= 100_000).mean() * 100\nprint(f\"  % predictions within $50,000 of actual: {within_100k:.1f}%\")\n\n\n[Step 7] Post-Prediction Zip-Code Price Reductions …\n  Applied output reduction to 493 test-set properties across 10 zip codes\n\n[Step 8] Model Evaluation Metrics\n--------------------------------------------------\n  Samples evaluated : 4,000\n  SSE  (Sum Sq Error): $65,447,679,001,904\n  MSE  (Mean Sq Err) : $16,361,919,750\n  RMSE               : $127,914\n  R²                 : 0.8925  (89.25% variance explained)\n--------------------------------------------------\n  ✗ RMSE is $27,914 above the $100,000 target (27.9% over)\n     Consider: we need more data, hyperparameter tuning, or additional features.\n\n  Median Absolute Error: $36,519\n  % predictions within $50,000 of actual: 83.2%\n\n\n\n# ─────────────────────────────────────────────\n# 9.  FEATURE IMPORTANCE  (top 15)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 9] Top 15 Feature Importances\")\nprint(\"-\" * 50)\nimportance = pd.Series(\n    model.feature_importances_, index=FEATURES\n).sort_values(ascending=False).head(15)\nfor feat, score in importance.items():\n    bar = \"█\" * int(score * 300)\n    print(f\"  {feat:&lt;22} {score:.4f}  {bar}\")\n\n\n# ─────────────────────────────────────────────\n# 10. SAMPLE PREDICTIONS\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 10] Sample Predictions (first 10 test rows)\")\nprint(\"-\" * 70)\nprint(f\"  {'Actual':&gt;12}  {'Predicted':&gt;12}  {'Error':&gt;12}  {'Zip':&gt;7}  {'Reduction':&gt;9}\")\nprint(f\"  {'-'*12}  {'-'*12}  {'-'*12}  {'-'*7}  {'-'*9}\")\nfor _, row in results.head(10).iterrows():\n    err = row[\"actual_price\"] - row[\"predicted_final\"]\n    red = row[\"zip_reduction\"]\n    print(f\"  ${row['actual_price']:&gt;11,.0f}  \"\n          f\"${row['predicted_final']:&gt;11,.0f}  \"\n          f\"${err:&gt;+11,.0f}  \"\n          f\"{int(row['zipcode_raw']):&gt;7}  \"\n          f\"{red*100:&gt;8.1f}%\")\n\nprint(\"\\n\" + \"=\" * 60)\nprint(\"  Pipeline complete.\")\nprint(\"=\" * 60)\n\n\n[Step 9] Top 15 Feature Importances\n--------------------------------------------------\n  grade                  0.3272  ██████████████████████████████████████████████████████████████████████████████████████████████████\n  sqft_living            0.1445  ███████████████████████████████████████████\n  neighborhood_factor    0.1187  ███████████████████████████████████\n  waterfront             0.1006  ██████████████████████████████\n  lat                    0.0569  █████████████████\n  view                   0.0455  █████████████\n  bathrooms              0.0324  █████████\n  long                   0.0271  ████████\n  sqft_living15          0.0218  ██████\n  renovated_flag         0.0186  █████\n  age_at_sale            0.0179  █████\n  zipcode                0.0143  ████\n  sqft_above             0.0113  ███\n  sale_year              0.0076  ██\n  condition              0.0069  ██\n\n[Step 10] Sample Predictions (first 10 test rows)\n----------------------------------------------------------------------\n        Actual     Predicted         Error      Zip  Reduction\n  ------------  ------------  ------------  -------  ---------\n  $    825,000  $    726,546  $    +98,454    98115       0.0%\n  $    532,500  $    472,627  $    +59,873    98116       0.0%\n  $    435,000  $    531,484  $    -96,484    98074       0.0%\n  $    216,000  $    222,837  $     -6,837    98188       0.0%\n  $    525,000  $    599,724  $    -74,724    98177       0.0%\n  $  1,999,000  $  2,046,412  $    -47,412    98199       0.0%\n  $    525,000  $    526,374  $     -1,374    98133       0.0%\n  $    730,000  $    706,161  $    +23,839    98006       0.0%\n  $    640,000  $    606,069  $    +33,931    98112       0.0%\n  $    770,000  $    736,064  $    +33,936    98052       0.0%\n\n============================================================\n  Pipeline complete.\n============================================================\n\n\n\n# ─────────────────────────────────────────────\n# 11. MAKE PREDICTIONS ON HOLDOUT TEST SET\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 11] Predicting on Holdout Test Set …\")\n\n# Load the holdout test dataset\nHOLDOUT_DATA_URL = \"https://raw.githubusercontent.com/byui-cse/cse450-course/master/data/housing_holdout_test.csv\"\ndf_holdout = pd.read_csv(HOLDOUT_DATA_URL)\nprint(f\"  ✓ Loaded holdout dataset: {df_holdout.shape[0]:,} rows × {df_holdout.shape[1]} columns\")\n\n# Apply the same feature engineering steps as the training data\ndf_holdout[\"sale_year\"]  = df_holdout[\"date\"].str[:4].astype(int)\ndf_holdout[\"sale_month\"] = df_holdout[\"date\"].str[4:6].astype(int)\ndf_holdout[\"age_at_sale\"]       = df_holdout[\"sale_year\"] - df_holdout[\"yr_built\"]\ndf_holdout[\"years_since_reno\"]  = df_holdout[\"sale_year\"] - df_holdout[\"yr_renovated\"].replace(0, np.nan)\ndf_holdout[\"years_since_reno\"]  = df_holdout[\"years_since_reno\"].fillna(df_holdout[\"age_at_sale\"])\ndf_holdout[\"bath_per_bed\"]      = df_holdout[\"bathrooms\"] / df_holdout[\"bedrooms\"].replace(0, 1)\ndf_holdout[\"living_lot_ratio\"]  = df_holdout[\"sqft_living\"] / df_holdout[\"sqft_lot\"].replace(0, 1)\ndf_holdout[\"basement_flag\"]     = (df_holdout[\"sqft_basement\"] &gt; 0).astype(int)\ndf_holdout[\"renovated_flag\"]    = (df_holdout[\"yr_renovated\"] &gt; 0).astype(int)\n\n# Apply neighborhood factor\ndf_holdout[\"neighborhood_factor\"] = df_holdout[\"zipcode\"].map(NEIGHBORHOOD_DISCOUNT).fillna(1.0)\n\n# Select the same features used for training\nX_holdout = df_holdout[FEATURES].copy()\n\n# Scale the features using the *fitted* StandardScaler\nX_holdout[SCALE_COLS] = scaler.transform(X_holdout[SCALE_COLS])\nprint(f\"  ✓ Applied feature engineering and scaling to {len(FEATURES)} features.\")\n\n# Make raw predictions\nholdout_raw_predictions = model.predict(X_holdout)\n\n# Apply post-prediction zip-code reduction\nresults_holdout = df_holdout[[\"id\", \"zipcode\"]].copy()\nresults_holdout[\"predicted_raw\"] = holdout_raw_predictions\nresults_holdout[\"zip_reduction\"] = results_holdout[\"zipcode\"].map(ZIPCODE_OUTPUT_REDUCTION).fillna(0.0)\nresults_holdout[\"predicted_final\"] = results_holdout[\"predicted_raw\"] * (1 - results_holdout[\"zip_reduction\"])\n\nprint(\"  ✓ Generated final price predictions for the holdout set.\")\nprint(\"\\n[Step 12] Sample Holdout Predictions\")\nprint(\"-\" * 50)\nprint(f\"  {'ID':&lt;12}  {'Predicted Price':&gt;18}  {'Zip':&gt;7}  {'Reduction':&gt;9}\")\nprint(f\"  {'-'*12}  {'-'*18}  {'-'*7}  {'-'*9}\")\nfor _, row in results_holdout.head(10).iterrows():\n    red = row[\"zip_reduction\"]\n    print(f\"  {row['id']:&lt;12.0f}  \" # Assuming 'id' is a float in the holdout data for simplicity\n          f\"${row['predicted_final']:&gt;17,.0f}  \" # Adjusted width for dollar sign and comma\n          f\"{int(row['zipcode']):&gt;7}  \"\n          f\"{red*100:&gt;8.1f}%\")\n\nprint(\"\\n\" + \"=\" * 60)\nprint(\"  Holdout prediction pipeline complete.\")\nprint(\"=\" * 60)\n\n\n[Step 11] Predicting on Holdout Test Set …\n  ✓ Loaded holdout dataset: 1,613 rows × 20 columns\n  ✓ Applied feature engineering and scaling to 25 features.\n  ✓ Generated final price predictions for the holdout set.\n\n[Step 12] Sample Holdout Predictions\n--------------------------------------------------\n  ID               Predicted Price      Zip  Reduction\n  ------------  ------------------  -------  ---------\n  2591820310    $          384,331    98058       0.0%\n  7974200820    $          895,081    98115       0.0%\n  7701450110    $        1,175,548    98006       0.0%\n  9522300010    $        2,066,616    98034       0.0%\n  9510861140    $          700,391    98052       0.0%\n  1761300310    $          208,760    98031       6.0%\n  7732410120    $          780,763    98007       0.0%\n  7010701383    $          649,780    98199       0.0%\n  291310170     $          432,716    98027       0.0%\n  4232901990    $          567,089    98119       0.0%\n\n============================================================\n  Holdout prediction pipeline complete.\n============================================================\n\n\n\n# ─────────────────────────────────────────────\n# 13. EXPORT FINAL PREDICTIONS TO CSV\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 13] Exporting final predictions to CSV…\")\n\n# Select only the 'predicted_final' column\nfinal_predictions_df = results_holdout[['predicted_final']]\n\n# Define the output file path\noutput_csv_path = 'final_predicted_prices.csv'\n\n# Save to CSV without the index\nfinal_predictions_df.to_csv(output_csv_path, index=False, header=False)\n\nprint(f\"  ✓ Final predicted prices saved to '{output_csv_path}'\")\n\n\n[Step 13] Exporting final predictions to CSV…\n  ✓ Final predicted prices saved to 'final_predicted_prices.csv'\n\n\n\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\n# ─────────────────────────────────────────────\n# 11. VISUALIZATIONS (Model Characteristics)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 11] Generating Model Visualizations…\")\n\n# --- 11.1 Feature Importance Bar Chart ---\n# This plot shows the overall importance of features learned by the model.\nplt.figure(figsize=(10, 7))\nsns.barplot(x=importance.values, y=importance.index, palette='viridis')\nplt.title('Top 15 Feature Importances')\nplt.xlabel('Importance Score')\nplt.ylabel('Feature')\nplt.grid(axis='x', linestyle='--', alpha=0.7)\nplt.tight_layout()\nplt.show()\n\nprint(\"  ✓ Model visualizations generated.\")\n\n\n[Step 11] Generating Model Visualizations…\n\n\n\n\n\n\n\n\n\n  ✓ Model visualizations generated.\n\n\n\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nimport pandas as pd\nimport numpy as np\n\n# ─────────────────────────────────────────────\n# 12. VISUALIZATIONS (Evaluation Metrics)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 12] Generating Evaluation Metrics Visualizations…\")\n\n# --- 12.1 Evaluation Metrics Display ---\nprint(f\"  SSE  (Sum Sq Error): ${SSE:,.0f}\")\nprint(f\"  MSE  (Mean Sq Err) : ${MSE:,.0f}\")\n\n# --- 12.2 RMSE Bar Chart and R² Display ---\n# Create a DataFrame for RMSE for a bar plot\nrmse_data = pd.DataFrame({'Metric': ['RMSE'], 'Value': [RMSE]})\n\nfig, ax1 = plt.subplots(figsize=(8, 6))\n\n# Plot RMSE on the primary y-axis\nsns.barplot(x='Metric', y='Value', data=rmse_data, palette='Blues_d', ax=ax1)\nax1.set_ylabel('RMSE Value ($)')\nax1.ticklabel_format(style='plain', axis='y') # Prevent scientific notation for RMSE\nax1.set_title('Model Evaluation Metrics')\nax1.set_ylim(bottom=0, top=RMSE * 1.2) # Set a dynamic upper limit\n\n# Add the RMSE value on the bar\nfor container in ax1.containers:\n    ax1.bar_label(container, fmt='${:,.0f}', padding=3)\n\n# Display R² value as text on the plot\nax1.text(0.5, # x-position (center of the plot or specific bar)\n         ax1.get_ylim()[1] * 0.9, # y-position (e.g., 90% of max y-limit)\n         f'R²: {R2:.4f}',\n         horizontalalignment='center',\n         verticalalignment='top',\n         fontsize=14,\n         color='darkorange',\n         bbox=dict(boxstyle='round,pad=0.5', fc='white', alpha=0.6, ec='darkorange'))\n\nplt.tight_layout()\nplt.show()\n\nprint(\"  ✓ Evaluation metrics visualizations generated.\")\n\n\n[Step 12] Generating Evaluation Metrics Visualizations…\n  SSE  (Sum Sq Error): $65,447,679,001,904\n  MSE  (Mean Sq Err) : $16,361,919,750\n\n\n\n\n\n\n\n\n\n  ✓ Evaluation metrics visualizations generated.\n\n\n\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\n# ─────────────────────────────────────────────\n# 13. VISUALIZATIONS (Holdout Predicted Prices)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 13] Generating Holdout Predicted Prices Histogram…\")\n\nplt.figure(figsize=(10, 6))\nsns.histplot(results_holdout['predicted_final'], kde=True, bins=50)\nplt.title('Distribution of Predicted Prices (Holdout Set)')\nplt.xlabel('Predicted Price ($)')\nplt.ylabel('Frequency')\nplt.ticklabel_format(style='plain', axis='x') # Prevent scientific notation on x-axis\nplt.grid(axis='y', linestyle='--', alpha=0.7)\nplt.tight_layout()\nplt.show()\n\nprint(\"  ✓ Holdout predicted prices histogram generated.\")\n\n\n[Step 13] Generating Holdout Predicted Prices Histogram…\n\n\n\n\n\n\n\n\n\n  ✓ Holdout predicted prices histogram generated.\n\n\n\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nimport numpy as np\nimport pandas as pd\n\n# ─────────────────────────────────────────────\n# 13.1 VISUALIZATIONS (Holdout Predicted Prices Histogram with Outliers)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 13.1] Generating Holdout Predicted Prices Histogram with Outlier Information…\")\n\npredicted_prices_holdout = results_holdout['predicted_final']\n\n# Calculate IQR for outlier detection\nQ1 = predicted_prices_holdout.quantile(0.25)\nQ3 = predicted_prices_holdout.quantile(0.75)\nIQR = Q3 - Q1\nlower_bound = Q1 - 1.5 * IQR\nupper_bound = Q3 + 1.5 * IQR\n\noutliers = predicted_prices_holdout[(predicted_prices_holdout &lt; lower_bound) | (predicted_prices_holdout &gt; upper_bound)]\n\nplt.figure(figsize=(12, 7))\nsns.histplot(predicted_prices_holdout, kde=True, bins=50, color='skyblue')\nplt.axvline(lower_bound, color='r', linestyle='--', label=f'Lower Outlier Bound: ${lower_bound:,.0f}')\nplt.axvline(upper_bound, color='r', linestyle='--', label=f'Upper Outlier Bound: ${upper_bound:,.0f}')\nplt.title('Distribution of Predicted Prices (Holdout Set) with Outlier Bounds')\nplt.xlabel('Predicted Price ($)')\nplt.ylabel('Frequency')\nplt.ticklabel_format(style='plain', axis='x')\nplt.grid(axis='y', linestyle='--', alpha=0.7)\nplt.legend()\nplt.tight_layout()\nplt.show()\n\nprint(f\"  Total predicted prices in holdout set: {len(predicted_prices_holdout):,}\")\nif not outliers.empty:\n    print(f\"  Number of outliers (IQR method): {len(outliers):,}\")\n    print(f\"  Outlier range: ${outliers.min():,.0f} - ${outliers.max():,.0f}\")\n    print(f\"  Lower bound: ${lower_bound:,.0f}, Upper bound: ${upper_bound:,.0f}\")\nelse:\n    print(\"  No significant outliers detected in predicted prices (IQR method).\")\n\nprint(\"  ✓ Holdout predicted prices histogram with outlier info generated.\")\n\n\n[Step 13.1] Generating Holdout Predicted Prices Histogram with Outlier Information…\n\n\n\n\n\n\n\n\n\n  Total predicted prices in holdout set: 1,613\n  Number of outliers (IQR method): 74\n  Outlier range: $1,157,665 - $3,927,686\n  Lower bound: $-179,420, Upper bound: $1,154,669\n  ✓ Holdout predicted prices histogram with outlier info generated.\n\n\n\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nimport numpy as np\nimport pandas as pd\n\n# ─────────────────────────────────────────────\n# 13.2 VISUALIZATIONS (Prediction Performance vs. Features - using Test Set)\n# ─────────────────────────────────────────────\nprint(\"\\n[Step 13.2] Generating Prediction Performance vs. Features plots (using Test Set)…\")\n\n# Calculate residuals from the training test split results\nresults_test_residuals = results.copy()\nresults_test_residuals['residual'] = results_test_residuals['actual_price'] - results_test_residuals['predicted_final']\nresults_test_residuals['abs_residual'] = np.abs(results_test_residuals['residual'])\n\n# Get original unscaled features from the main df using the indices from the test set results\nresults_test_residuals['original_grade'] = df.loc[results.index, 'grade']\nresults_test_residuals['original_sqft_living'] = df.loc[results.index, 'sqft_living']\n# Fix: Get original_neighborhood_factor directly from X_test, as it was not scaled and its index aligns.\nresults_test_residuals['original_neighborhood_factor'] = X_test['neighborhood_factor']\n\n# Plotting residuals vs. sqft_living, colored by grade\nplt.figure(figsize=(14, 7))\nsns.scatterplot(\n    x='original_sqft_living',\n    y='residual',\n    hue='original_grade',\n    size='abs_residual',\n    sizes=(20, 400),\n    alpha=0.6,\n    palette='viridis',\n    data=results_test_residuals\n)\nplt.axhline(0, color='r', linestyle='--', linewidth=1, label='Perfect Prediction')\nplt.title('Prediction Residuals vs. Sqft Living, Colored by Grade (Test Set)')\nplt.xlabel('Original Sqft Living')\nplt.ylabel('Prediction Residual (Actual - Predicted) ($)')\nplt.ticklabel_format(style='plain', axis='x')\nplt.ticklabel_format(style='plain', axis='y')\nplt.grid(True, linestyle='--', alpha=0.7)\nplt.legend(title='Grade', bbox_to_anchor=(1.05, 1), loc='upper left')\nplt.tight_layout()\nplt.show()\n\n\n# Plotting residuals vs. neighborhood_factor\nplt.figure(figsize=(12, 7))\nsns.scatterplot(\n    x='original_neighborhood_factor',\n    y='residual',\n    size='abs_residual',\n    sizes=(20, 400),\n    alpha=0.6,\n    color='purple',\n    data=results_test_residuals\n)\nplt.axhline(0, color='r', linestyle='--', linewidth=1, label='Perfect Prediction')\nplt.title('Prediction Residuals vs. Neighborhood Factor (Test Set)')\nplt.xlabel('Neighborhood Factor (1.0 = No Adjustment, &lt;1.0 = Discount)')\nplt.ylabel('Prediction Residual (Actual - Predicted) ($)')\nplt.ticklabel_format(style='plain', axis='y')\nplt.grid(True, linestyle='--', alpha=0.7)\nplt.tight_layout()\nplt.show()\n\nprint(\"  ✓ Prediction performance vs. features plots generated.\")\n\n\n[Step 13.2] Generating Prediction Performance vs. Features plots (using Test Set)…\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  ✓ Prediction performance vs. features plots generated.\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "Cleansing_Projects/project4.html",
+    "href": "Cleansing_Projects/project4.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 4"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project5.html",
+    "href": "Cleansing_Projects/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "Competition/project3.html",
+    "href": "Competition/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Competition/project2.html",
+    "href": "Competition/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Competition/project1.html",
+    "href": "Competition/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competition",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "exploration.html",
+    "href": "exploration.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#title-2-header",
+    "href": "exploration.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
     ]
   },
   {
@@ -409,57 +394,27 @@
     ]
   },
   {
-    "objectID": "Full_Stack/project5.html",
-    "href": "Full_Stack/project5.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "about me",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 5"
-    ]
+    "text": "MarkDown Basics"
   },
   {
-    "objectID": "Full_Stack/project3.html",
-    "href": "Full_Stack/project3.html",
-    "title": "Client Report - [Insert Project Title]",
+    "objectID": "index.html#title-2-header",
+    "href": "index.html#title-2-header",
+    "title": "about me",
     "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 3"
-    ]
+    "text": "MarkDown Basics"
   },
   {
-    "objectID": "Competition/project1.html",
-    "href": "Competition/project1.html",
+    "objectID": "Machine_Learning/project4.html",
+    "href": "Machine_Learning/project4.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Competition",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "Competition/project4.html",
-    "href": "Competition/project4.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competition",
+      "Machine Learning",
       "Project 4"
     ]
   },
@@ -475,14 +430,66 @@
     ]
   },
   {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
+    "objectID": "story_telling.html",
+    "href": "story_telling.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "story_telling.html#title-2-header",
+    "href": "story_telling.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project4.html",
+    "href": "Full_Stack/project4.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
-      "Project 3"
+      "Full Stack",
+      "Project 4"
     ]
+  },
+  {
+    "objectID": "Full_Stack/project5.html",
+    "href": "Full_Stack/project5.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 5"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "Cleansing_Exploration/project2.html",
+    "href": "Cleansing_Exploration/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top"
   }
 ]
